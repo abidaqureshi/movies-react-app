@@ -17,7 +17,7 @@
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
     "react-redux": "^7.0.3",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.0",
     "react-test-renderer": "^16.8.6",
     "redux": "^4.0.1",
     "redux-thunk": "^2.3.0",
@@ -32,8 +32,8 @@
   "scripts": {
     "analyze": "source-map-explorer 'build/static/js/*.js'",
     "lint": "./node_modules/eslint/bin/eslint.js -c .eslintrc.json --format codeframe 'src/**'",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
